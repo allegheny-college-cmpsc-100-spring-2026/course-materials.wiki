@@ -1,4 +1,7 @@
 ## Table of Contents
 
-* Installing supporting tools
-* Using and adding hardware to the Raspberry Pi Pico
+The following entries provide instructions for installing and using the various technical platforms required
+for this course.
+
+* [Installing supporting tools]()
+* [Using and adding hardware to the Raspberry Pi Pico]()
