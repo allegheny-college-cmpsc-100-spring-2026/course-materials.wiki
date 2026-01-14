@@ -26,7 +26,7 @@ This guide was prepared by Allegheny's ACM student chapter and is designed to se
 
 **CIS Department Discord:**
 
-- Join here: [discord.gg/tWa2BwXqSp](https://discord.gg/tWa2BwXqSp)
+- Join here: [discord.gg/HBtyZqvf](https://discord.gg/HBtyZqvf)
 - **Primary course communication channel**
 
 **ACM Discord Server (optional):**
