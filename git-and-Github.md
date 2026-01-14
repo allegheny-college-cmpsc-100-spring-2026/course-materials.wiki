@@ -5,7 +5,7 @@ Github is both an _upload_ and _download_ site. We will use different words duri
 |Regular word|Nerd words|
 |:-----------|:------------------|
 |Download    |`clone`, `pull`    |
-|Upload      |`commit`, `push`   |
+|Upload      |`add`, `commit`, `push`   |
 
 ### `clone`
 
@@ -35,3 +35,7 @@ Click `Clone Repository` and provide the link the in field that pops up at the t
 <img width="620" height="101" alt="image" src="https://github.com/user-attachments/assets/13140958-751d-4282-bf36-ab546e0b3e4f" />
 
 Press the `Enter` key, provide the password used when setting up an SSH key, and the content will download for the first time!
+
+### `add`, `commit`, `push`
+
+#### `commit`
