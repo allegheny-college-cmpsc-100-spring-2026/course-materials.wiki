@@ -46,3 +46,4 @@ The work of sending content _back_ to Github is a three-step process: `add`, `co
 |`commit`|Packages those changes under a common "label" (a "commit message") |
 |`push`|Sends those changes to the remote (the Github site) |
 
+Like anything in this course there are at least two ways to do this. We will show the visual one in class, though the instructor (and others) may use text-based methods to do this. Regardless of the method, you'll need to remember the password that you associate with your SSH key (created in previous steps) each time you do this: that's a way that Github can verify that it's _you_, and not anyone else.
