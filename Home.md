@@ -11,4 +11,4 @@ for this course.
 
 ### Operations cheat sheets
 
-- [git and Github](/allegheny-college-cmpsc-100-spring-2026/course-materials/wiki/Installing-Supporting-Tools)
+- [git and Github](/allegheny-college-cmpsc-100-spring-2026/course-materials/wiki/git-and-Github)
