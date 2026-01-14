@@ -39,3 +39,9 @@ Press the `Enter` key, provide the password used when setting up an SSH key, and
 ### `add`, `commit`, `push`
 
 The work of sending content _back_ to Github is a three-step process: `add`, `commit`, and `push`. We can think of these three steps this way:
+
+|Step | Purpose |
+|`add` (or `stage) |Allows users to choose changes to submit |
+|`commit`|Packages those changes under a common "label" (a "commit message") |
+|`push`|Sends those changes to the remote (the Github site) |
+
