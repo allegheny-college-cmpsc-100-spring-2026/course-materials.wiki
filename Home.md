@@ -4,4 +4,4 @@ The following entries provide instructions for installing and using the various 
 for this course.
 
 * [Installing supporting tools](/allegheny-college-cmpsc-100-spring-2026/course-materials/wiki/Installing-Supporting-Tools)
-* [Using and adding hardware to the Raspberry Pi Pico]()
+* Using and adding hardware to the Raspberry Pi Pico
