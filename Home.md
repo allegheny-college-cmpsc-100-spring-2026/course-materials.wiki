@@ -3,5 +3,5 @@
 The following entries provide instructions for installing and using the various technical platforms required
 for this course.
 
-* [Installing supporting tools]()
+* [Installing supporting tools](/Installing-Supporting-Tools)
 * [Using and adding hardware to the Raspberry Pi Pico]()
