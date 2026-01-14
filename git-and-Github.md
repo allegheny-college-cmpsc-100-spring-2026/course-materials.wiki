@@ -30,3 +30,6 @@ Heading to VSCode, locate the `Source Control` menu. It's located on the sidebar
 
 <img width="342" height="147" alt="image" src="https://github.com/user-attachments/assets/3f759dc4-1c28-42fa-be3b-dc297d26ef0c" />
 
+Click `Clone Repository` and provide the link the in field that pops up at the top of the VSCode window.
+
+<img width="620" height="101" alt="image" src="https://github.com/user-attachments/assets/13140958-751d-4282-bf36-ab546e0b3e4f" />
