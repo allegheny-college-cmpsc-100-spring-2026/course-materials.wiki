@@ -1,5 +1,13 @@
 # Overview
 
+## Installing `git`
+
+If you are using Mac or Unix, it's likely `git` has already been installed. To check if you have a functioning install of git, open you terminal in VSCode and type:
+```
+git --version
+```
+If you see a message _similar to_ `git version 2.39.5`, you have `git` installed.
+
 > [!WARNING]
 > If you are using Windows, it's possible that `git` hasn't been installed yet.
 > Install using the following installer:
