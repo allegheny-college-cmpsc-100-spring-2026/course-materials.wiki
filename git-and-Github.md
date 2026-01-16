@@ -43,3 +43,17 @@ The work of sending content _back_ to Github is a three-step process: `add`, `co
 <img width="960" height="540" alt="CMPSC 100 - Introduction" src="https://github.com/user-attachments/assets/ad5401ff-44d3-4a17-a914-cb66085adfaa" />
 
 Like anything in this course there are at least two ways to do this. We will show the visual one in class, though the instructor (and others) may use text-based methods to do this. Regardless of the method, you'll need to remember the password that you associate with your SSH key (created in previous steps) each time you do this: that's a way that Github can verify that it's _you_, and not anyone else.
+
+#### CLI commands
+
+For some folks, it's easier/better to use text commands in the terminal. Here're the equivalents for `stage`, `commit`, and `push`:
+
+|Command | Purpose|
+|:-------|:-------|
+|`git add -A`| Stages all changes |
+|`git commit -m "YOUR_COMMIT_MESSAGE"`| Adds a `commit` message |
+|`git push origin main`| Sends/sync changes to Github |
+
+>[!NOTE]
+> You need to be in the assignment's `parent` folder to perform the 
+> above commands.
