@@ -40,10 +40,6 @@ Press the `Enter` key, provide the password used when setting up an SSH key, and
 
 The work of sending content _back_ to Github is a three-step process: `add`, `commit`, and `push`. We can think of these three steps this way:
 
-|Step | Purpose |
-|:----|:--------|
-|`add` (or `stage) |Allows users to choose changes to submit |
-|`commit`|Packages those changes under a common "label" (a "commit message") |
-|`push`|Sends those changes to the remote (the Github site) |
+<img width="960" height="540" alt="CMPSC 100 - Introduction" src="https://github.com/user-attachments/assets/ad5401ff-44d3-4a17-a914-cb66085adfaa" />
 
 Like anything in this course there are at least two ways to do this. We will show the visual one in class, though the instructor (and others) may use text-based methods to do this. Regardless of the method, you'll need to remember the password that you associate with your SSH key (created in previous steps) each time you do this: that's a way that Github can verify that it's _you_, and not anyone else.
