@@ -2,7 +2,9 @@
 
 This guide will install the tools used to run the `Python` programming language using an application called `uv`.
 
-## Mac and Unix
+## Installing `uv`
+
+### Mac and Unix
 
 >[!TIP]
 > Use `curl` to download and install the package manager:
@@ -16,7 +18,7 @@ This guide will install the tools used to run the `Python` programming language 
 > wget -qO- https://astral.sh/uv/install.sh | sh
 > ```
 
-## Windows
+### Windows
 
 >[!TIP]
 > Use `Powershell` to install `uv`:
