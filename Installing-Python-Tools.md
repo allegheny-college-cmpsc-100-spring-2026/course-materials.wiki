@@ -1,6 +1,6 @@
 # Overview
 
-This guide will install the tools used to run the `Python` programming language using an application called `uv`.
+This guide will install the tools used to run the `Python` programming language using an application called `uv`. The following instructions are a paraphrase of [https://docs.astral.sh/uv/guides/install-python/](https://docs.astral.sh/uv/guides/install-python/).
 
 ## Installing `uv`
 
