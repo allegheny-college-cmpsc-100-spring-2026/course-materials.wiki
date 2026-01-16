@@ -51,7 +51,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 Use `Powershell` to install `uv`:
 ```powershell
-powershell -c "irm https://astral.sh/uv/install.ps1 | more"
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
 ## Installing `Python`
