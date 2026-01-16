@@ -19,7 +19,7 @@ If you see a message _similar to_ `git version 2.39.5`, you have `git` installed
 
 ## Configuring `git`
 
-Run the following commands with the relevant information filled in:
+Run the following commands individually in sequence with the relevant information filled in:
 ```bash
 git config --global user.email "YOUR_ALLEGHENY_EMAIL"
 ```
