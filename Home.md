@@ -6,7 +6,7 @@ for this course.
 ### Installing and using hardware
 
 - [x] [Installing supporting tools](/allegheny-college-cmpsc-100-spring-2026/course-materials/wiki/Installing-Supporting-Tools)
-- [x] [Installing Python language tools](/allegheny-college-cmpsc-100-spring-2026/course-materials/wiki/Installing-Python-Tools)
+- [x] [Installing Python and git tools](/allegheny-college-cmpsc-100-spring-2026/course-materials/wiki/Installing-Python-and-git-Tools)
 - [ ] Using and adding hardware to the Raspberry Pi Pico
 
 ### Operations cheat sheets
