@@ -30,3 +30,9 @@ We'll use `uv` to install the latest version of Python:
 ```bash
 uv python install
 ```
+
+To verify your installation, run:
+```bash
+uv run python --version
+```
+If Python installed correctly, you should see a message _similar to_: `Python 3.12.12`.
