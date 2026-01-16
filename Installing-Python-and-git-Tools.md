@@ -1,6 +1,6 @@
 # Overview
 
-> [!NOTE]
+> [!WARNING]
 > If you are using Windows, it's possible that `git` hasn't been installed yet.
 > Install using the following installer:
 > * https://github.com/git-for-windows/git/releases/tag/v2.52.0.windows.1
