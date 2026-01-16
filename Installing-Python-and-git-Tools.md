@@ -1,8 +1,13 @@
 # Overview
 
-This guide will install the tools used to run the `Python` programming language using an application called `uv`. The following instructions are a paraphrase of [`uv` installation documentation](https://docs.astral.sh/uv/guides/install-python/).
+> [!NOTE]
+> If you are using Windows, it's possible that `git` hasn't been installed yet.
+> Install using the following installer:
+> * https://github.com/git-for-windows/git/releases/tag/v2.52.0.windows.1
 
 ## Installing `uv`
+
+This guide will install the tools used to run the `Python` programming language using an application called `uv`. The following instructions are a paraphrase of [`uv` installation documentation](https://docs.astral.sh/uv/guides/install-python/).
 
 ### Mac and Unix
 
