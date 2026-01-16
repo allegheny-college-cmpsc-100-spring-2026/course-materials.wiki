@@ -66,3 +66,15 @@ To verify your installation, run:
 uv run python --version
 ```
 If Python installed correctly, you should see a message _similar to_: `Python 3.12.12`.
+
+### Installing `gatorgrader`
+
+`gatorgrader` is our in-house grading tool: a program that allows both you and the instructional staff
+to assess your progress on assignments in the course. To install it:
+```bash
+uv pip install gatorgrade
+```
+To use this tool in our assignments, run the following command in a given assignment folder:
+```bash
+uv run gatorgrade --config .gatorgrade.yml
+```
